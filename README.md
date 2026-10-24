@@ -30,8 +30,14 @@ This repository contains public product information. The application source is n
 
 ## Related
 
+- [DoodleDev](https://doodledev.app/)
 - [Game Boy Color](https://github.com/mitchivin/game-boy-color)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
+- [iPod Original](https://github.com/mitchivin/ipod-original)
+- [OP-XY](https://github.com/mitchivin/te-opxy)
+- [OP-1 Field](https://github.com/mitchivin/te-op1-field)
+- [Rugby 08](https://github.com/mitchivin/rugby08)
+- [Frostbolt Player](https://github.com/mitchivin/frostbolt-player)
 
 ## Credits
 
