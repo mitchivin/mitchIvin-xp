@@ -11,7 +11,7 @@ Works on desktop and phone. Open the site, log in, and dig around.
 ## On the desktop
 
 - **Portfolio.** Browse My Projects, learn about Mitch, view his resume, or get in touch from the desktop.
-- **Music.** Listen with MiPod Classic or switch between Media Player's Headspace and Corona skins.
+- **Music.** Listen with iPod Classic or switch between Media Player's Headspace and Corona skins.
 - **Games.** Open Mi Boy Color, Minesweeper and 3D Pinball, or revisit the World of Warcraft login screen.
 - **Other programs.** Chat with MitchBot in Live Messenger, draw in Paint, or write a note in Notepad.
 - **Desktop controls.** Move windows, arrange shortcuts, and explore the menus. The CRT effect can be turned on or off.
@@ -31,7 +31,7 @@ This repository contains public product information. The application source is n
 ## Related
 
 - [Mi Boy Color](https://github.com/mitchivin/miboy)
-- [MiPod](https://github.com/mitchivin/mipod)
+- [iPod Classic](https://github.com/mitchivin/ipod-classic)
 
 ## Credits
 
