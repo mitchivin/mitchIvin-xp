@@ -31,7 +31,10 @@ This repository contains public product information. The application source is n
 ## Related
 
 - [DoodleDev](https://doodledev.app/)
+- [PSP](https://github.com/mitchivin/psp)
+- [Game Boy](https://github.com/mitchivin/game-boy)
 - [Game Boy Color](https://github.com/mitchivin/game-boy-color)
+- [BUDDY](https://github.com/mitchivin/gbc-buddy)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [iPod Original](https://github.com/mitchivin/ipod-original)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
